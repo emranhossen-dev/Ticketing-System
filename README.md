@@ -15,5 +15,5 @@ Database design and SQL queries for the Football Ticket Booking System assignmen
 
 ## Submission Links
 
-- ERD (Public): _add Draw.io / Lucidchart link here_
-- Viva Video (Public): _add Google Drive / YouTube Unlisted link here_
+- ERD (Public): [View ERD on Draw.io](https://viewer.diagrams.net/?edit=_blank&layers=1&nav=1&title=erd.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Femranhossen-dev%2FTicketing-System%2Fmain%2Ferd.drawio)
+- GitHub Repository: [emranhossen-dev/Ticketing-System](https://github.com/emranhossen-dev/Ticketing-System)

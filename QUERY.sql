@@ -101,3 +101,23 @@ SELECT
 FROM Bookings
 WHERE payment_status IS NULL
 ORDER BY booking_id;
+
+-- Query 4: booking details with user name and match fixture
+SELECT
+    b.booking_id,
+    u.full_name,
+    m.fixture,
+    b.total_cost
+FROM Bookings b
+INNER JOIN Users u ON b.user_id = u.user_id
+INNER JOIN Matches m ON b.match_id = m.match_id
+ORDER BY b.booking_id;
+
+-- Query 5: all users and their booking ids (including fans with no bookings)
+SELECT
+    u.user_id,
+    u.full_name,
+    b.booking_id
+FROM Users u
+LEFT JOIN Bookings b ON u.user_id = b.user_id
+ORDER BY u.user_id, b.booking_id;

@@ -121,3 +121,24 @@ SELECT
 FROM Users u
 LEFT JOIN Bookings b ON u.user_id = b.user_id
 ORDER BY u.user_id, b.booking_id;
+
+-- Query 6: bookings with total_cost strictly higher than average cost
+SELECT
+    booking_id,
+    match_id,
+    total_cost
+FROM Bookings
+WHERE total_cost > (
+    SELECT AVG(total_cost)
+    FROM Bookings
+)
+ORDER BY booking_id;
+
+-- Query 7: next 2 most expensive matches after skipping the highest one
+SELECT
+    match_id,
+    fixture,
+    base_ticket_price
+FROM Matches
+ORDER BY base_ticket_price DESC
+LIMIT 2 OFFSET 1;
